@@ -1,0 +1,20 @@
+Java BitSet - Quick Notes
+1. BitSet is a class in java.util.package
+2. It stores a sequence of bits (0s and 1s)
+3. Similar to dynamically resizeable boolean array
+4. Memory efficient because it stores 64 bits in one long
+5. Automatically grows when required.
+A dynamically resizeable, memory efficient collection of bits.
+
+Java MessageDigest - Quick Notes
+1. MessageDigest is a class in Java, used to generate cryptographic hash (digest) of data
+2. It converts input data into fixed length hash
+3. We use it to: verify data integrity, Detect whether a file or data's has been modified, generate hashes for data, Support cryptographic operations
+
+Java ByteBuffer - Quick Notes
+ByteBuffer is a class from java.nio package used to store and manipulate data (bytes) efficiently
+1. It acts as a container for Bytes and is commonly used in file I/O, network programming and NIO operations
+2. Transfer data between channels and buffers
+3. Handles network Communication
+4. Works with files using Java NIO.
+5. Avoids unnecessary intermediate byte-array operations in many I/O workflows
